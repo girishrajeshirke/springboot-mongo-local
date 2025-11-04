@@ -1,0 +1,28 @@
+### HTTP test collection (use with IntelliJ HTTP Client or VS Code REST Client)
+
+### List users
+GET http://localhost:8080/api/users
+
+### Create user
+POST http://localhost:8080/api/users
+Content-Type: application/json
+
+{
+  "name": "Alice",
+  "email": "alice@example.com"
+}
+
+### Get by id
+GET http://localhost:8080/api/users/{{id}}
+
+### Update
+PUT http://localhost:8080/api/users/{{id}}
+Content-Type: application/json
+
+{
+  "name": "Alice Smith",
+  "email": "alice@example.com"
+}
+
+### Delete
+DELETE http://localhost:8080/api/users/{{id}}
