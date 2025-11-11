@@ -34,6 +34,7 @@ public class UserController {
         // prevent duplicate email
         System.out.println("This is second git commit");
         System.out.println("I want to commit this change in the second commit");
+        System.out.println("my third commit");
         repo.findByEmail(user.getEmail()).ifPresent(u -> {
             throw new ResponseStatusException(HttpStatus.CONFLICT, "Email already exists");
         });
