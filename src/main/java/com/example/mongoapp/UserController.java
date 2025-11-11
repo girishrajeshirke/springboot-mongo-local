@@ -36,6 +36,7 @@ public class UserController {
         System.out.println("I want to commit this change in the second commit");
         System.out.println("my third commit");
         System.out.println("practice 1 commits");
+        System.out.println("creating a branch off HEAD");
         repo.findByEmail(user.getEmail()).ifPresent(u -> {
             throw new ResponseStatusException(HttpStatus.CONFLICT, "Email already exists");
         });
