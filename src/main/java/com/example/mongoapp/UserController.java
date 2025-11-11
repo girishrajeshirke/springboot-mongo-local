@@ -37,6 +37,7 @@ public class UserController {
         System.out.println("my third commit");
         System.out.println("practice 1 commits");
         System.out.println("practice 2 commit");
+        System.out.println("commit coming on top of master");
         repo.findByEmail(user.getEmail()).ifPresent(u -> {
             throw new ResponseStatusException(HttpStatus.CONFLICT, "Email already exists");
         });
